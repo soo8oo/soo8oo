@@ -1,0 +1,7 @@
+echo "# soo8oo" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/soo8oo/soo8oo.git
+git push -u origin main
